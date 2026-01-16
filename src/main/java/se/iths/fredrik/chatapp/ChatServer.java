@@ -1,8 +1,8 @@
-package se.sprinto.hakan.chatapp;
+package se.iths.fredrik.chatapp;
 
 import org.springframework.stereotype.Component;
-import se.sprinto.hakan.chatapp.service.UserService;
-import se.sprinto.hakan.chatapp.service.MessageService;
+import se.iths.fredrik.chatapp.service.UserService;
+import se.iths.fredrik.chatapp.service.MessageService;
 
 import java.io.IOException;
 import java.net.ServerSocket;

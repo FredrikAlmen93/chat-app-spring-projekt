@@ -1,4 +1,4 @@
-package se.sprinto.hakan.chatapp;
+package se.iths.fredrik.chatapp;
 
 public class ChatClientMain {
 

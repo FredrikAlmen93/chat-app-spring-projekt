@@ -1,21 +1,23 @@
-package se.sprinto.hakan.chatapp.model;
+package se.iths.fredrik.chatapp.model;
+
+import jakarta.persistence.*;
 
 import java.util.ArrayList;
 import java.util.List;
-
+@Entity
+@Table(name="users")
 public class User {
+    @Id
+    @GeneratedValue(strategy=GenerationType.IDENTITY)
     private Long id;
+
     private String username;
     private String password;
+
+    @OneToMany(mappedBy = "user", cascade = CascadeType.REMOVE, fetch = FetchType.LAZY)
     private List<Message> messages = new ArrayList<>();
 
     public User() {
-    }
-
-    public User(Long id, String username, String password) {
-        this.id = id;
-        this.username = username;
-        this.password = password;
     }
 
     public User(String username, String password) {

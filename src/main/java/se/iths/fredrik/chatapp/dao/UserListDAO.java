@@ -1,7 +1,7 @@
 //package se.sprinto.hakan.chatapp.dao;
 //
 //
-//import se.sprinto.hakan.chatapp.model.User;
+//import model.se.iths.fredrik.chatapp.User;
 //
 //import java.util.ArrayList;
 //import java.util.List;

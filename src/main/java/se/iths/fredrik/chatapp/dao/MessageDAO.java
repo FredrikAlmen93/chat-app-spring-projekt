@@ -1,6 +1,6 @@
-package se.sprinto.hakan.chatapp.dao;
+package se.iths.fredrik.chatapp.dao;
 
-import se.sprinto.hakan.chatapp.model.Message;
+import se.iths.fredrik.chatapp.model.Message;
 
 import java.util.List;
 

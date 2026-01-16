@@ -1,7 +1,7 @@
 //package se.sprinto.hakan.chatapp.dao;
 //
 //
-//import se.sprinto.hakan.chatapp.model.Message;
+//import model.se.iths.fredrik.chatapp.Message;
 //
 //import java.time.LocalDateTime;
 //import java.util.ArrayList;

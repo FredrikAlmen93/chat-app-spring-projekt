@@ -1,9 +1,9 @@
-package se.sprinto.hakan.chatapp;
+package se.iths.fredrik.chatapp;
 
-import se.sprinto.hakan.chatapp.model.Message;
-import se.sprinto.hakan.chatapp.model.User;
-import se.sprinto.hakan.chatapp.service.MessageService;
-import se.sprinto.hakan.chatapp.service.UserService;
+import se.iths.fredrik.chatapp.model.Message;
+import se.iths.fredrik.chatapp.model.User;
+import se.iths.fredrik.chatapp.service.MessageService;
+import se.iths.fredrik.chatapp.service.UserService;
 
 import java.io.BufferedReader;
 import java.io.IOException;

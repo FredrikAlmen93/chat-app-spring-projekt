@@ -1,0 +1,28 @@
+Entitet - User
+Attributer - id(PK), username, password
+---------------------------------
+Entitet - Messages
+Attributer - id(PK), user_id(FK), text, timestamp
+---------------------------------
+Entitet - Profiles
+Attributer - id(PK), user_id(FK), description, profile_pic
+---------------------------------
+Entitet - Comments
+Attributer - id(PK), message_id(FK), user_id(FK), timestamp, text
+---------------------------------
+Entitet - Tags
+Attributer - id(PK), name
+---------------------------------
+Entitet - Message_tags (join tabell, ManyToMany)
+Attributer - message_id, tag_id
+---------------------------------
+
+Relationer:
+
+User 1:n Messages
+User 1:n Comments
+User 1:1 Profiles
+Messages 1:n Comments
+Messages n:m Tags (genom Message_tags)
+
+SQL-queries finns i "queries.sql"
